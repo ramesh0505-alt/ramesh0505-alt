@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 278" width="100%" height="100%">
+  <defs>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; font-size: 13.5px; }
+      .l1 { opacity: 0.78; animation: glowIn 2.2s ease-in-out 0.1s infinite; }
+      .l2 { opacity: 0.85; animation: glowIn 2.6s ease-in-out 0.3s infinite; }
+      .l3 { opacity: 0.85; animation: glowIn 2.6s ease-in-out 0.5s infinite; }
+      .l4 { opacity: 0.85; animation: glowIn 2.6s ease-in-out 0.7s infinite; }
+      .l5 { opacity: 0.85; animation: glowIn 2.6s ease-in-out 0.9s infinite; }
+      .l6 { opacity: 0.85; animation: glowIn 2.6s ease-in-out 1.1s infinite; }
+      .l7 { opacity: 0.85; animation: glowIn 2.6s ease-in-out 1.3s infinite; }
+      .l8 { opacity: 0.95; animation: glowIn 2.2s ease-in-out 1.5s infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+      @keyframes glowIn { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="274" rx="10" fill="#131524" stroke="url(#termBorder)" stroke-width="1.6"/>
+  <!-- Window Header -->
+  <rect x="2" y="2" width="916" height="34" rx="10" fill="#1a1b26"/>
+  <rect x="2" y="24" width="916" height="12" fill="#1a1b26"/>
+  <line x1="2" y1="36" x2="918" y2="36" stroke="#24283b" stroke-width="1"/>
+  <circle cx="24" cy="19" r="5.5" fill="#f7768e"/>
+  <circle cx="44" cy="19" r="5.5" fill="#e0af68"/>
+  <circle cx="64" cy="19" r="5.5" fill="#9ece6a"/>
+  <text x="460" y="23" text-anchor="middle" class="m" font-size="12" fill="#7aa2f7">ramesh@cyber-node: ~/profile/whoami</text>
+
+  <!-- Terminal Body -->
+  <g transform="translate(26, 66)" class="m">
+    <text class="l1" y="0" fill="#9ece6a">$ whoami</text>
+    <text class="l2" y="26" fill="#c0caf5">  name     : <tspan fill="#7dcfff">Gaddala Ramesh Babu</tspan></text>
+    <text class="l3" y="52" fill="#c0caf5">  role     : <tspan fill="#bb9af7">B.Tech CSE (IoT) · Third Year (Pursuing)</tspan></text>
+    <text class="l4" y="78" fill="#c0caf5">  campus   : <tspan fill="#7aa2f7">PSCMR College of Engineering &amp; Technology, Vijayawada</tspan></text>
+    <text class="l5" y="104" fill="#c0caf5">  weapons  : <tspan fill="#9ece6a">C · Python · JS · HTML/CSS/Bootstrap · Node · Express · MySQL · ESP32</tspan></text>
+    <text class="l6" y="130" fill="#c0caf5">  missions : <tspan fill="#7dcfff">VillageLink (Full-Stack)</tspan>  |  <tspan fill="#bb9af7">ESP32 Home Automation (IoT)</tspan></text>
+    <text class="l7" y="156" fill="#c0caf5">  status   : <tspan fill="#e0af68">Learning · Building · Open to Internship Opportunities</tspan></text>
+    <text class="l8" y="188" fill="#9ece6a">$ ./launch_dashboard.sh --theme tokyo-night <tspan fill="#7dcfff" class="cursor">▋</tspan></text>
+  </g>
+</svg>
