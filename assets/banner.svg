@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d17"/>
+      <stop offset="50%" stop-color="#131524"/>
+      <stop offset="100%" stop-color="#1a1b26"/>
+    </linearGradient>
+    <linearGradient id="neonBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff">
+        <animate attributeName="stop-color" values="#7dcfff;#bb9af7;#7aa2f7;#7dcfff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#bb9af7">
+        <animate attributeName="stop-color" values="#bb9af7;#7aa2f7;#7dcfff;#bb9af7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#7aa2f7">
+        <animate attributeName="stop-color" values="#7aa2f7;#7dcfff;#bb9af7;#7aa2f7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c0caf5"/>
+      <stop offset="55%" stop-color="#7dcfff"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="35%" r="40%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7dcfff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7aa2f7" stroke-width="0.6" stroke-opacity="0.12"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <polygon points="28,12 1172,12 1188,28 1188,292 1172,308 28,308 12,292 12,28"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; }
+      .disp { font-family: 'Segoe UI', 'Space Grotesk', system-ui, sans-serif; }
+      .pulse-dot { animation: pulse 1.8s ease-in-out infinite; }
+      .flicker { animation: flicker 5s infinite; }
+      .drift { animation: drift 14s linear infinite; }
+      .float-slow { animation: floatY 4.5s ease-in-out infinite; }
+      .dash-flow { stroke-dasharray: 10 8; animation: dash 2.4s linear infinite; }
+      .dash-flow-rev { stroke-dasharray: 8 10; animation: dashRev 3.2s linear infinite; }
+      .scanline { animation: scan 5.5s linear infinite; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes flicker {
+        0%, 19%, 21%, 63%, 65%, 100% { opacity: 1; }
+        20%, 64% { opacity: 0.72; }
+      }
+      @keyframes dash { to { stroke-dashoffset: -36; } }
+      @keyframes dashRev { to { stroke-dashoffset: 36; } }
+      @keyframes floatY { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes scan { 0% { transform: translateY(-40px); } 100% { transform: translateY(330px); } }
+      @keyframes drift { 0% { transform: translateX(0); } 100% { transform: translateX(-40px); } }
+    </style>
+  </defs>
+
+  <!-- Outer dark clipped cyber chassis -->
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect width="1200" height="320" fill="url(#glowRight)"/>
+    <g class="drift" opacity="0.7">
+      <rect x="0" y="0" width="1280" height="320" fill="url(#grid)"/>
+    </g>
+
+    <!-- Perspective cyber floor grid -->
+    <g stroke="#bb9af7" stroke-opacity="0.14" stroke-width="1">
+      <line x1="0" y1="262" x2="1200" y2="262"/>
+      <line x1="0" y1="280" x2="1200" y2="280"/>
+      <line x1="0" y1="298" x2="1200" y2="298"/>
+      <line x1="150" y1="245" x2="20" y2="320"/>
+      <line x1="350" y1="245" x2="270" y2="320"/>
+      <line x1="550" y1="245" x2="530" y2="320"/>
+      <line x1="750" y1="245" x2="790" y2="320"/>
+      <line x1="950" y1="245" x2="1060" y2="320"/>
+      <line x1="1100" y1="245" x2="1200" y2="310"/>
+    </g>
+
+    <!-- Animated scanning beam -->
+    <rect class="scanline" x="0" y="0" width="1200" height="28" fill="url(#scanGrad)"/>
+
+    <!-- Circuit / HUD traces (kept clean of text labels) -->
+    <path class="dash-flow" d="M 40 86 H 170 L 200 72 H 390" fill="none" stroke="#7dcfff" stroke-width="1.2" stroke-opacity="0.55"/>
+    <path class="dash-flow-rev" d="M 1160 232 H 980 L 948 256 H 790" fill="none" stroke="#bb9af7" stroke-width="1.3" stroke-opacity="0.6"/>
+    <circle cx="390" cy="72" r="3" fill="#7dcfff" filter="url(#glow)"/>
+    <circle cx="790" cy="256" r="3" fill="#bb9af7" filter="url(#glow)"/>
+
+    <!-- Floating HUD Radar Emblem (Right Side) — outer translate, inner float -->
+    <g transform="translate(1015, 160)">
+      <g class="float-slow">
+      <circle r="76" fill="#0d1117" fill-opacity="0.65" stroke="#7aa2f7" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle r="58" fill="none" stroke="#7dcfff" stroke-opacity="0.28" stroke-dasharray="14 8" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="40" fill="none" stroke="#bb9af7" stroke-opacity="0.45" stroke-dasharray="6 6" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Radar sweep -->
+      <path d="M 0 0 L 0 -54 A 54 54 0 0 1 42 -34 Z" fill="#7dcfff" fill-opacity="0.18">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <!-- Center IoT chip icon -->
+      <rect x="-18" y="-18" width="36" height="36" rx="5" fill="#1a1b26" stroke="#7dcfff" stroke-width="1.8" filter="url(#glow)"/>
+      <text x="0" y="5" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#c0caf5">IoT</text>
+      <!-- Chip pins -->
+      <g stroke="#bb9af7" stroke-width="1.6">
+        <line x1="-10" y1="-26" x2="-10" y2="-18"/>
+        <line x1="0" y1="-26" x2="0" y2="-18"/>
+        <line x1="10" y1="-26" x2="10" y2="-18"/>
+        <line x1="-10" y1="18" x2="-10" y2="26"/>
+        <line x1="0" y1="18" x2="0" y2="26"/>
+        <line x1="10" y1="18" x2="10" y2="26"/>
+        <line x1="-26" y1="-10" x2="-18" y2="-10"/>
+        <line x1="-26" y1="0" x2="-18" y2="0"/>
+        <line x1="-26" y1="10" x2="-18" y2="10"/>
+        <line x1="18" y1="-10" x2="26" y2="-10"/>
+        <line x1="18" y1="0" x2="26" y2="0"/>
+        <line x1="18" y1="10" x2="26" y2="10"/>
+      </g>
+      </g>
+    </g>
+
+    <!-- Top Status HUD Bar -->
+    <g transform="translate(56, 46)">
+      <circle class="pulse-dot" cx="6" cy="0" r="4.5" fill="#9ece6a" filter="url(#glow)"/>
+      <text x="20" y="4" class="mono" font-size="12" fill="#9ece6a" letter-spacing="1.6">SYSTEM ONLINE</text>
+      <text x="165" y="4" class="mono" font-size="12" fill="#565f89">//</text>
+      <text x="190" y="4" class="mono" font-size="12" fill="#7dcfff" letter-spacing="1.4">NODE: ramesh0505-alt</text>
+    </g>
+    <text x="1144" y="50" text-anchor="end" class="mono" font-size="11.5" fill="#7aa2f7" letter-spacing="1.2">LOC: VIJAYAWADA · IN</text>
+
+    <!-- Main Identity Typography -->
+    <text x="56" y="132" class="mono" font-size="13" fill="#bb9af7" letter-spacing="2.8">&gt; INITIALIZING PLAYER PROFILE...</text>
+    <text x="56" y="190" class="disp flicker" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1" filter="url(#glow)">GADDALA RAMESH BABU</text>
+    <text x="56" y="228" class="mono" font-size="17" fill="#c0caf5" letter-spacing="0.8">
+      FULL-STACK WEB <tspan fill="#7dcfff">//</tspan> ESP32 &amp; IoT SYSTEMS <tspan fill="#bb9af7">//</tspan> CSE (IoT) YR-03
+    </text>
+
+    <!-- Bottom HUD Tags -->
+    <g transform="translate(56, 256)" class="mono" font-size="11">
+      <rect x="0" y="0" width="136" height="26" rx="4" fill="#1a1b26" stroke="#7aa2f7" stroke-opacity="0.6"/>
+      <text x="68" y="17" text-anchor="middle" fill="#7dcfff">CLASS: BUILDER</text>
+
+      <rect x="148" y="0" width="174" height="26" rx="4" fill="#1a1b26" stroke="#bb9af7" stroke-opacity="0.6"/>
+      <text x="235" y="17" text-anchor="middle" fill="#bb9af7">MODE: LEARN &amp; SHIP</text>
+
+      <rect x="334" y="0" width="164" height="26" rx="4" fill="#1a1b26" stroke="#9ece6a" stroke-opacity="0.6"/>
+      <text x="416" y="17" text-anchor="middle" fill="#9ece6a">OPEN TO INTERN</text>
+    </g>
+
+    <!-- Animated neon power rail at bottom -->
+    <rect x="40" y="297" width="1120" height="2.5" fill="#24283b"/>
+    <rect x="40" y="297" width="280" height="2.5" fill="url(#neonBorder)" filter="url(#glow)">
+      <animate attributeName="x" values="40;880;40" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Chamfered Neon Outer Border -->
+  <polygon points="28,12 1172,12 1188,28 1188,292 1172,308 28,308 12,292 12,28" fill="none" stroke="url(#neonBorder)" stroke-width="2"/>
+  <!-- Corner Brackets -->
+  <g stroke="#7dcfff" stroke-width="2.6" fill="none">
+    <path d="M 12 64 V 28 L 28 12 H 64"/>
+    <path d="M 1136 12 H 1172 L 1188 28 V 64"/>
+    <path d="M 12 256 V 292 L 28 308 H 64"/>
+    <path d="M 1136 308 H 1172 L 1188 292 V 256"/>
+  </g>
+</svg>
