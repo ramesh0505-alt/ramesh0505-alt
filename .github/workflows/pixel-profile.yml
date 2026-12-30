@@ -1,0 +1,52 @@
+name: Update Pixel Status Card
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  push:
+    branches:
+      - main
+    paths:
+      - profile.json
+      - pixel_profile.py
+      - .github/workflows/pixel-profile.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pixel-status-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-status:
+    name: Regenerate assets/status.svg safely
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate status.svg without overwriting custom SVGs
+        run: |
+          mkdir -p /tmp/pixel-out
+          python3 pixel_profile.py --config profile.json --out /tmp/pixel-out
+          cp /tmp/pixel-out/status.svg assets/status.svg
+
+      - name: Commit updated status.svg if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/status.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: regenerate STATUS.EXE pixel card"
+            git push
+          else
+            echo "No changes to assets/status.svg"
+          fi
