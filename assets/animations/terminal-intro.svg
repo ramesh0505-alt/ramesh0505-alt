@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 278" width="940" height="278" role="img" aria-label="Hacker Terminal Profile Introduction for Gaddala Ramesh Babu">
+  <defs>
+    <linearGradient id="termFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3fd0ff"/>
+      <stop offset="50%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; font-size: 13.5px; }
+      .l1 { animation: pulseText 3.2s ease-in-out 0.0s infinite; }
+      .l2 { animation: pulseText 3.2s ease-in-out 0.3s infinite; }
+      .l3 { animation: pulseText 3.2s ease-in-out 0.6s infinite; }
+      .l4 { animation: pulseText 3.2s ease-in-out 0.9s infinite; }
+      .l5 { animation: pulseText 3.2s ease-in-out 1.2s infinite; }
+      .l6 { animation: pulseText 3.2s ease-in-out 1.5s infinite; }
+      .l7 { animation: pulseText 3.2s ease-in-out 1.8s infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+      @keyframes pulseText { 0%, 100% { opacity: 1; } 50% { opacity: 0.78; } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="936" height="274" rx="12" fill="#071a2b" stroke="url(#termFrame)" stroke-width="1.8"/>
+  <rect x="2" y="2" width="936" height="36" rx="12" fill="#0b2236"/>
+  <rect x="2" y="26" width="936" height="12" fill="#0b2236"/>
+  <line x1="2" y1="38" x2="938" y2="38" stroke="#1f4d66" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#f7768e"/>
+  <circle cx="44" cy="20" r="5.5" fill="#ffe27a"/>
+  <circle cx="64" cy="20" r="5.5" fill="#7affd8"/>
+  <text x="470" y="24" text-anchor="middle" class="m" font-size="12" fill="#3fd0ff">ramesh0505-alt@ocean-node: ~/command/whoami</text>
+
+  <g transform="translate(28, 72)" class="m">
+    <text class="l1" y="0" fill="#7affd8">$ whoami</text>
+    <text class="l2" y="28" fill="#e8fbff">  name      : <tspan fill="#3fd0ff">Gaddala Ramesh Babu</tspan></text>
+    <text class="l3" y="56" fill="#e8fbff">  degree    : <tspan fill="#bb9af7">B.Tech CSE (Internet of Things) · Third Year, Pursuing</tspan></text>
+    <text class="l4" y="84" fill="#e8fbff">  campus    : <tspan fill="#7aa2f7">PSCMR College of Engineering &amp; Technology, Vijayawada</tspan></text>
+    <text class="l5" y="112" fill="#e8fbff">  focus     : <tspan fill="#7affd8">Full-Stack Web · Node.js · JavaScript · ESP32 · IoT Systems</tspan></text>
+    <text class="l6" y="140" fill="#e8fbff">  status    : <tspan fill="#ffe27a">Open to Software Development &amp; IoT Internships</tspan></text>
+    <text class="l7" y="176" fill="#7affd8">$ echo &quot;Evidence first. Security first. Ship clean.&quot; <tspan fill="#3fd0ff" class="cursor">▋</tspan></text>
+  </g>
+</svg>
