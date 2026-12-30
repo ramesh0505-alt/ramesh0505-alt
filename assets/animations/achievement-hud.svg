@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 296" width="1100" height="296" role="img" aria-label="Achievement Showcase HUD — Resume-listed credentials pending original file verification">
+  <defs>
+    <linearGradient id="achBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fd0ff"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7affd8"/>
+    </linearGradient>
+    <style>
+      .hd { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1.5px; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+      .t { font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 12px; font-weight: 700; fill: #e8fbff; }
+      .s { font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 10.5px; fill: #84a6bd; }
+      .tag { font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 9.5px; font-weight: 700; }
+      .blink { animation: blink 2.2s ease-in-out infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <rect width="1100" height="296" rx="12" fill="#041322" stroke="url(#achBorder)" stroke-width="1.5"/>
+
+  <!-- Header Strip -->
+  <rect x="0" y="0" width="1100" height="44" rx="12" fill="#0b2233"/>
+  <rect x="0" y="30" width="1100" height="14" fill="#0b2233"/>
+  <line x1="0" y1="44" x2="1100" y2="44" stroke="#1f4d66"/>
+  <circle class="blink" cx="24" cy="22" r="4.5" fill="#ffe27a"/>
+  <text x="38" y="26" class="hd" fill="#3fd0ff">ACHIEVEMENT &amp; CREDENTIAL LOG</text>
+  <text x="1076" y="26" text-anchor="end" class="mono" font-size="10.5" fill="#ffe27a" letter-spacing="1.0">STATUS: RESUME-LISTED · ORIGINAL FILE VERIFICATION PENDING</text>
+
+  <!-- Row 1 (4 Cards) -->
+  <!-- Card 1 -->
+  <g transform="translate(20, 62)">
+    <rect width="256" height="96" rx="8" fill="#0b2233" stroke="#3fd0ff" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="4" height="96" rx="2" fill="#3fd0ff"/>
+    <text x="16" y="26" class="t">Problem Solving</text>
+    <text x="16" y="43" class="t">&amp; Innovation (79h)</text>
+    <text x="16" y="64" class="s">Wadhwani / APSSDC · Oct 2025</text>
+    <text x="16" y="83" class="tag" fill="#ffe27a">[PENDING FILE CHECK]</text>
+  </g>
+  <!-- Card 2 -->
+  <g transform="translate(288, 62)">
+    <rect width="256" height="96" rx="8" fill="#0b2233" stroke="#bb9af7" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="4" height="96" rx="2" fill="#bb9af7"/>
+    <text x="16" y="26" class="t">Job Readiness via</text>
+    <text x="16" y="43" class="t">Web Technologies</text>
+    <text x="16" y="64" class="s">Study Comrade · Nov 2025</text>
+    <text x="16" y="83" class="tag" fill="#ffe27a">[PENDING FILE CHECK]</text>
+  </g>
+  <!-- Card 3 -->
+  <g transform="translate(556, 62)">
+    <rect width="256" height="96" rx="8" fill="#0b2233" stroke="#7affd8" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="4" height="96" rx="2" fill="#7affd8"/>
+    <text x="16" y="26" class="t">Cyber Security</text>
+    <text x="16" y="43" class="t">Workshop</text>
+    <text x="16" y="64" class="s">Thetechunique · Apr 2025</text>
+    <text x="16" y="83" class="tag" fill="#ffe27a">[PENDING FILE CHECK]</text>
+  </g>
+  <!-- Card 4 -->
+  <g transform="translate(824, 62)">
+    <rect width="256" height="96" rx="8" fill="#0b2233" stroke="#7aa2f7" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="4" height="96" rx="2" fill="#7aa2f7"/>
+    <text x="16" y="26" class="t">Introduction to C</text>
+    <text x="16" y="43" class="t">Course Certificate</text>
+    <text x="16" y="64" class="s">Sololearn · Feb 2025</text>
+    <text x="16" y="83" class="tag" fill="#ffe27a">[PENDING FILE CHECK]</text>
+  </g>
+
+  <!-- Row 2 (3 Cards + Honest Policy Panel) -->
+  <!-- Card 5 -->
+  <g transform="translate(20, 174)">
+    <rect width="256" height="96" rx="8" fill="#0b2233" stroke="#3fd0ff" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="4" height="96" rx="2" fill="#3fd0ff"/>
+    <text x="16" y="26" class="t">C Programming</text>
+    <text x="16" y="43" class="t">Basics</text>
+    <text x="16" y="64" class="s">Simplilearn SkillUP · Jan 2025</text>
+    <text x="16" y="83" class="tag" fill="#ffe27a">[PENDING FILE CHECK]</text>
+  </g>
+  <!-- Card 6 -->
+  <g transform="translate(288, 174)">
+    <rect width="256" height="96" rx="8" fill="#0b2233" stroke="#bb9af7" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="4" height="96" rx="2" fill="#bb9af7"/>
+    <text x="16" y="26" class="t">AI Tools Workshop</text>
+    <text x="16" y="43" class="t">Participation</text>
+    <text x="16" y="64" class="s">be10x · Dec 2023</text>
+    <text x="16" y="83" class="tag" fill="#ffe27a">[PENDING FILE CHECK]</text>
+  </g>
+  <!-- Card 7 -->
+  <g transform="translate(556, 174)">
+    <rect width="256" height="96" rx="8" fill="#0b2233" stroke="#7affd8" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="4" height="96" rx="2" fill="#7affd8"/>
+    <text x="16" y="26" class="t">Certificate of</text>
+    <text x="16" y="43" class="t">Recognition</text>
+    <text x="16" y="64" class="s">MY Bharat · Date on file</text>
+    <text x="16" y="83" class="tag" fill="#ffe27a">[PENDING FILE CHECK]</text>
+  </g>
+  <!-- Card 8: Integrity Note -->
+  <g transform="translate(824, 174)">
+    <rect width="256" height="96" rx="8" fill="#071929" stroke="#1f4d66" stroke-dasharray="6 4"/>
+    <text x="16" y="28" class="mono" font-size="11" font-weight="700" fill="#7affd8">EVIDENCE POLICY</text>
+    <text x="16" y="50" class="s">No fabricated IDs, XP,</text>
+    <text x="16" y="67" class="s">or awards. Links added</text>
+    <text x="16" y="84" class="s">once originals verified.</text>
+  </g>
+</svg>
