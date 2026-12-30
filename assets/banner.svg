@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="RAMESH0505-ALT — Gaddala Ramesh Babu Ocean Cyberpunk Pixel Robot Banner">
+  <defs>
+    <!-- Unified Ocean Depth + Tokyo Night Sky Gradient -->
+    <linearGradient id="oceanSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030d19"/>
+      <stop offset="42%" stop-color="#071e31"/>
+      <stop offset="78%" stop-color="#0f203c"/>
+      <stop offset="100%" stop-color="#171630"/>
+    </linearGradient>
+
+    <!-- Animated Neon Border (Ocean Cyan -> Electric Blue -> Neon Purple) -->
+    <linearGradient id="cyberOceanBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fd0ff">
+        <animate attributeName="stop-color" values="#3fd0ff;#7aa2f7;#bb9af7;#3fd0ff" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#bb9af7">
+        <animate attributeName="stop-color" values="#bb9af7;#3fd0ff;#7affd8;#bb9af7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#7affd8">
+        <animate attributeName="stop-color" values="#7affd8;#bb9af7;#7aa2f7;#7affd8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Hero Title Gradient -->
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8fbff"/>
+      <stop offset="45%" stop-color="#3fd0ff"/>
+      <stop offset="78%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+
+    <!-- Ocean Wave Fills -->
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f3a5c" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#1f2d59" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0f4968" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#125575" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#2b3d75" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#196b88" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fd0ff" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#7affd8" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="glowCyan" cx="18%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#3fd0ff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#3fd0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="84%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="robotHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3fd0ff" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#bb9af7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#071e31" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Scanline Beam -->
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3fd0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3fd0ff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#3fd0ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Cyber Grid Pattern -->
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#3fd0ff" stroke-width="0.6" stroke-opacity="0.10"/>
+    </pattern>
+
+    <!-- Glow Filter -->
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Chamfered Cyber Chassis Clip -->
+    <clipPath id="chassisClip">
+      <polygon points="28,12 1172,12 1188,28 1188,312 1172,328 28,328 12,312 12,28"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; }
+      .disp { font-family: 'Segoe UI', 'Space Grotesk', system-ui, sans-serif; }
+      .pulse-dot { animation: pulse 1.8s ease-in-out infinite; }
+      .dash-flow { stroke-dasharray: 10 8; animation: dash 2.6s linear infinite; }
+      .dash-flow-rev { stroke-dasharray: 8 10; animation: dashRev 3.4s linear infinite; }
+      .scanline { animation: scan 6s linear infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes dash { to { stroke-dashoffset: -36; } }
+      @keyframes dashRev { to { stroke-dashoffset: 36; } }
+      @keyframes scan { 0% { transform: translateY(-36px); } 100% { transform: translateY(350px); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#chassisClip)">
+    <!-- Sky & Ambient Glows -->
+    <rect width="1200" height="340" fill="url(#oceanSky)"/>
+    <rect width="1200" height="340" fill="url(#glowCyan)"/>
+    <rect width="1200" height="340" fill="url(#glowPurple)"/>
+    <rect width="1200" height="340" fill="url(#cyberGrid)"/>
+
+    <!-- Twinkling Pixel Stars & Floating Neon Particles -->
+    <g shape-rendering="crispEdges">
+      <rect x="110" y="72" width="4" height="4" fill="#e8fbff">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+      <rect x="292" y="54" width="4" height="4" fill="#7affd8">
+        <animate attributeName="opacity" values="1;0.2;1" dur="3.4s" begin="-1.1s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+      <rect x="488" y="66" width="6" height="6" fill="#bb9af7">
+        <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" begin="-0.7s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+      <rect x="646" y="42" width="4" height="4" fill="#e8fbff">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="-1.5s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+      <rect x="774" y="76" width="5" height="5" fill="#3fd0ff">
+        <animate attributeName="opacity" values="1;0.15;1" dur="2.9s" begin="-0.4s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+      <rect x="852" y="128" width="4" height="4" fill="#7affd8">
+        <animate attributeName="opacity" values="0.95;0.2;0.95" dur="3.8s" begin="-2.0s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1138" y="88" width="5" height="5" fill="#bb9af7">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" begin="-0.9s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1102" y="176" width="4" height="4" fill="#3fd0ff">
+        <animate attributeName="opacity" values="1;0.2;1" dur="3.0s" begin="-1.4s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+      <!-- Rising floating ocean-cyber particles -->
+      <circle cx="720" cy="240" r="2.2" fill="#3fd0ff" opacity="0.7">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-10 -120;4 -210" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="840" cy="255" r="2.6" fill="#bb9af7" opacity="0.7">
+        <animateTransform attributeName="transform" type="translate" values="0 0;12 -110;-4 -220" dur="9.5s" begin="-3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="9.5s" begin="-3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="910" cy="250" r="2" fill="#7affd8" opacity="0.75">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-8 -130;6 -210" dur="7.5s" begin="-1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="7.5s" begin="-1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1115" cy="260" r="2.4" fill="#3fd0ff" opacity="0.7">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-14 -120;0 -220" dur="10s" begin="-4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="10s" begin="-4.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Diagonal Pixel Comets -->
+    <g shape-rendering="crispEdges">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-110 180;-220 360" dur="10.5s" begin="-2s" repeatCount="indefinite"/>
+        <path d="M 740 -24 h4v4h-4z M 736 -20 h4v4h-4z" fill="#9ff3ff"/>
+        <path d="M 740 -20 h4v4h-4z" fill="#3fd0ff"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-110 180;-220 360" dur="12s" begin="-7.2s" repeatCount="indefinite"/>
+        <path d="M 1080 -32 h4v4h-4z M 1076 -28 h4v4h-4z" fill="#d8c8ff"/>
+        <path d="M 1080 -28 h4v4h-4z" fill="#bb9af7"/>
+      </g>
+    </g>
+
+    <!-- Animated Ocean Waves (Multi-layer SMIL) -->
+    <path fill="url(#waveBack)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,256 Q150,236 300,256 T600,256 T900,256 T1200,256 L1200,340 L0,340 Z;
+                M0,256 Q150,274 300,256 T600,256 T900,256 T1200,256 L1200,340 L0,340 Z;
+                M0,256 Q150,236 300,256 T600,256 T900,256 T1200,256 L1200,340 L0,340 Z"/>
+    </path>
+    <path fill="url(#waveMid)">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0,276 Q180,296 360,276 T720,276 T1080,276 T1200,276 L1200,340 L0,340 Z;
+                M0,276 Q180,256 360,276 T720,276 T1080,276 T1200,276 L1200,340 L0,340 Z;
+                M0,276 Q180,296 360,276 T720,276 T1080,276 T1200,276 L1200,340 L0,340 Z"/>
+    </path>
+    <path fill="url(#waveFront)">
+      <animate attributeName="d" dur="5.2s" repeatCount="indefinite"
+        values="M0,298 Q150,286 300,298 T600,298 T900,298 T1200,298 L1200,340 L0,340 Z;
+                M0,298 Q150,310 300,298 T600,298 T900,298 T1200,298 L1200,340 L0,340 Z;
+                M0,298 Q150,286 300,298 T600,298 T900,298 T1200,298 L1200,340 L0,340 Z"/>
+    </path>
+
+    <!-- Scanning Laser Beam -->
+    <rect class="scanline" x="0" y="0" width="1200" height="24" fill="url(#scanBeam)"/>
+
+    <!-- Circuit HUD Traces -->
+    <path class="dash-flow" d="M 42 78 H 188 L 214 64 H 410" fill="none" stroke="#3fd0ff" stroke-width="1.3" stroke-opacity="0.6"/>
+    <path class="dash-flow-rev" d="M 1158 242 H 996 L 966 266 H 800" fill="none" stroke="#bb9af7" stroke-width="1.3" stroke-opacity="0.6"/>
+    <circle cx="410" cy="64" r="3" fill="#3fd0ff" filter="url(#neonGlow)"/>
+    <circle cx="800" cy="266" r="3" fill="#bb9af7" filter="url(#neonGlow)"/>
+
+    <!-- RIGHT SIDE: Cyberpunk Radar Ring + Embedded Blinking Pixel Robot -->
+    <g transform="translate(1012, 162)">
+      <circle r="112" fill="url(#robotHalo)"/>
+      <circle r="92" fill="#06192a" fill-opacity="0.58" stroke="#3fd0ff" stroke-opacity="0.34" stroke-width="1.2"/>
+      <circle r="80" fill="none" stroke="#7aa2f7" stroke-opacity="0.32" stroke-dasharray="16 10" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="66" fill="none" stroke="#bb9af7" stroke-opacity="0.48" stroke-dasharray="6 8" stroke-width="1.4">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Subtle radar sweep wedge -->
+      <path d="M 0 0 L 0 -76 A 76 76 0 0 1 56 -51 Z" fill="#3fd0ff" fill-opacity="0.12">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- Pixel Robot Sprite (Exact sprite from pixel_profile.py, centered inside radar ring) -->
+      <g transform="translate(-80, -76)" shape-rendering="crispEdges">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 -10;0 -5" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
+          <!-- Dark outline -->
+          <path d="M70 0h20v10h-20zM70 10h20v10h-20zM40 20h80v10h-80zM30 30h10v10h-10zM120 30h10v10h-10zM20 40h10v10h-10zM130 40h10v10h-10zM20 50h10v10h-10zM130 50h10v10h-10zM20 60h10v10h-10zM130 60h10v10h-10zM20 70h10v10h-10zM130 70h10v10h-10zM20 80h10v10h-10zM50 80h60v10h-60zM130 80h10v10h-10zM20 90h10v10h-10zM130 90h10v10h-10zM30 100h100v10h-100zM40 110h10v10h-10zM110 110h10v10h-10zM30 120h10v10h-10zM120 120h10v10h-10zM30 130h10v10h-10zM120 130h10v10h-10zM40 140h20v10h-20zM100 140h20v10h-20z" fill="#131c30"/>
+          <!-- Primary chassis -->
+          <path d="M40 30h80v10h-80zM30 40h100v10h-100zM30 50h100v10h-100zM30 60h100v10h-100zM30 70h100v10h-100zM30 80h20v10h-20zM110 80h20v10h-20zM30 90h90v10h-90zM50 110h60v10h-60zM40 120h20v10h-20zM70 120h20v10h-20zM100 120h20v10h-20zM40 130h70v10h-70z" fill="#d0ddf2"/>
+          <!-- Antenna neon tip -->
+          <rect x="75" y="2" width="10" height="8" fill="#3fd0ff">
+            <animate attributeName="fill" values="#3fd0ff;#7affd8;#bb9af7;#3fd0ff" dur="2.4s" calcMode="discrete" repeatCount="indefinite"/>
+          </rect>
+          <!-- Shading -->
+          <path d="M120 90h10v10h-10zM60 120h10v10h-10zM90 120h10v10h-10zM110 130h10v10h-10z" fill="#8298ba"/>
+          <!-- Open eyes -->
+          <g>
+            <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.92;0.97" dur="3.4s" calcMode="discrete" repeatCount="indefinite"/>
+            <path d="M50 50h10v10h-10zM110 50h10v10h-10zM40 60h20v10h-20zM100 60h20v10h-20z" fill="#06202e"/>
+            <path d="M40 50h10v10h-10zM100 50h10v10h-10z" fill="#7affd8"/>
+          </g>
+          <!-- Blink frame -->
+          <g opacity="0">
+            <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.92;0.97" dur="3.4s" calcMode="discrete" repeatCount="indefinite"/>
+            <path d="M40 60h20v10h-20zM100 60h20v10h-20z" fill="#06202e"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Small floating pixel sparkle beside robot -->
+      <path d="M-98 -68 h4v4h-4z M-98 -64 h4v4h-4z M-106 -60 h8v4h-8z M-94 -60 h8v4h-8z M-98 -56 h4v4h-4z M-98 -52 h4v4h-4z" fill="#7affd8" shape-rendering="crispEdges">
+        <animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.4;0.8;1" dur="2.6s" calcMode="discrete" repeatCount="indefinite"/>
+      </path>
+      <path d="M96 36 h4v4h-4z M96 40 h4v4h-4z M88 44 h8v4h-8z M100 44 h8v4h-8z M96 48 h4v4h-4z M96 52 h4v4h-4z" fill="#bb9af7" shape-rendering="crispEdges">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.35;0.75;1" dur="3.1s" calcMode="discrete" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Top Status HUD Bar -->
+    <g transform="translate(56, 44)">
+      <circle class="pulse-dot" cx="6" cy="0" r="4.5" fill="#7affd8" filter="url(#neonGlow)"/>
+      <text x="20" y="4" class="mono" font-size="12" fill="#7affd8" letter-spacing="1.6">ONLINE // OPEN TO INTERNSHIPS</text>
+      <text x="292" y="4" class="mono" font-size="12" fill="#5b7294">::</text>
+      <text x="316" y="4" class="mono" font-size="12" fill="#3fd0ff" letter-spacing="1.4">SECTOR: VIJAYAWADA, IN</text>
+    </g>
+
+    <!-- Main Identity Typography -->
+    <text x="56" y="122" class="mono" font-size="13" fill="#bb9af7" letter-spacing="2.8">&gt; INITIALIZING OCEAN-CYBER COMMAND CENTER...</text>
+    <text x="56" y="182" class="disp" font-size="60" font-weight="800" fill="url(#heroGrad)" letter-spacing="1.5" filter="url(#neonGlow)">RAMESH0505-ALT</text>
+    <text x="56" y="218" class="mono" font-size="16" fill="#e8fbff" letter-spacing="1.1">
+      GADDALA RAMESH BABU <tspan fill="#3fd0ff">//</tspan> CSE (IoT) YR-03 <tspan fill="#bb9af7">//</tspan> FULL-STACK &amp; EMBEDDED
+    </text>
+
+    <!-- Compact HUD Tags -->
+    <g transform="translate(56, 244)" class="mono" font-size="11.5" font-weight="700">
+      <rect x="0" y="0" width="166" height="29" rx="5" fill="#06192a" fill-opacity="0.92" stroke="#3fd0ff" stroke-opacity="0.82"/>
+      <text x="83" y="18.5" text-anchor="middle" fill="#3fd0ff">PLAYER 1 · BUILDER</text>
+
+      <rect x="180" y="0" width="194" height="29" rx="5" fill="#06192a" fill-opacity="0.92" stroke="#bb9af7" stroke-opacity="0.82"/>
+      <text x="277" y="18.5" text-anchor="middle" fill="#d3bfff">NODE.JS · JS · MYSQL</text>
+
+      <rect x="388" y="0" width="184" height="29" rx="5" fill="#06192a" fill-opacity="0.92" stroke="#7affd8" stroke-opacity="0.82"/>
+      <text x="480" y="18.5" text-anchor="middle" fill="#7affd8">ESP32 · IoT SYSTEMS</text>
+    </g>
+
+    <!-- Bottom Animated Neon Power Rail -->
+    <rect x="44" y="314" width="1112" height="3" fill="#112840"/>
+    <rect x="44" y="314" width="280" height="3" fill="url(#cyberOceanBorder)" filter="url(#neonGlow)">
+      <animate attributeName="x" values="44;876;44" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Chamfered Neon Frame + Corner Brackets -->
+  <polygon points="28,12 1172,12 1188,28 1188,312 1172,328 28,328 12,312 12,28" fill="none" stroke="url(#cyberOceanBorder)" stroke-width="2"/>
+  <g stroke="#3fd0ff" stroke-width="2.6" fill="none">
+    <path d="M 12 68 V 28 L 28 12 H 68"/>
+    <path d="M 1132 12 H 1172 L 1188 28 V 68"/>
+    <path d="M 12 272 V 312 L 28 328 H 68"/>
+    <path d="M 1132 328 H 1172 L 1188 312 V 272"/>
+  </g>
+</svg>
