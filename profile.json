@@ -1,0 +1,19 @@
+{
+  "title": "RAMESH BABU",
+  "handle": "ramesh0505-alt",
+  "tagline": "CSE (IOT) - FULL-STACK & EMBEDDED",
+  "card_title": "STATUS.EXE",
+  "player": "PLAYER 1",
+  "fields": [
+    ["NAME", "GADDALA RAMESH BABU"],
+    ["CLASS", "CSE (IOT) YR 03"],
+    ["BASE", "VIJAYAWADA, INDIA"]
+  ],
+  "stack": ["C", "PY", "JS", "HTML", "CSS", "NODE", "SQL", "ESP32"],
+  "status": "ONLINE - OPEN TO INTERNSHIPS",
+  "quest": "FULL-STACK WEB & IOT SYSTEMS",
+  "footer": "THANKS FOR VISITING *",
+  "footer_hint": "PRESS START",
+  "theme": "ocean",
+  "character": "robot"
+}
