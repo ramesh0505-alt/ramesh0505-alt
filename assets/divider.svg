@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" shape-rendering="crispEdges" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071e31" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#3fd0ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#7affd8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#071e31" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="comet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fd0ff" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#3fd0ff"/>
+      <stop offset="100%" stop-color="#e8fbff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="13" width="1200" height="2" fill="url(#divLine)"/>
+  <!-- Center pixel diamond node -->
+  <rect x="594" y="8" width="12" height="12" fill="#071e31" stroke="#3fd0ff" stroke-width="2" transform="rotate(45 600 14)"/>
+  <rect x="598" y="12" width="4" height="4" fill="#bb9af7">
+    <animate attributeName="fill" values="#bb9af7;#7affd8;#3fd0ff;#bb9af7" dur="3s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+  <!-- Sweeping pixel comet -->
+  <rect x="-120" y="12" width="120" height="4" fill="url(#comet)">
+    <animate attributeName="x" values="-120;1200" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-120" y="12" width="80" height="4" fill="url(#comet)" opacity="0.6">
+    <animate attributeName="x" values="1200;-80" dur="4.6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
